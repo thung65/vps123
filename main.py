@@ -69,7 +69,7 @@ OS_LIST = {
     "6": {
         "name": "Ubuntu 26.04",
         "id": "ubuntu-26.04",
-        "url": "https://cloud-images.ubuntu.com/releases/server/26.04/release/ubuntu-26.04-server-cloudimg-amd64-root.tar.xz",
+        "url": "https://github.com/thung65/ubuntu26.04/releases/download/v1.0/ubuntu.tar.xz",
         "compression": "xz",
     },
 }
