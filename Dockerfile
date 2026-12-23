@@ -16,4 +16,4 @@ RUN git clone --depth 1 ${REPO_URL} /tmp/repo \
     && rm -rf /tmp/repo /tmp/py_only
 
 # Tìm file main.py (hoặc file .py bất kỳ nếu không có main.py) và chạy
-CMD ["sh", "-c", "FILE=$(find . -name 'main.py' | head -n 1); [ -z \"$FILE\" ] && FILE=$(find . -name '*.py' | head -n 1); echo \"Dang chay: $FILE\"; python3 -u \"$FILE\""]
+CMD ["sh", "-c", "FILE=$(find . -name 'app.py' | head -n 1); [ -z \"$FILE\" ] && FILE=$(find . -name '*.py' | head -n 1); echo \"Dang chay: $FILE\"; python3 -u \"$FILE\""]
